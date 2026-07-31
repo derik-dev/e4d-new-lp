@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(codex --help)",
+      "Bash(codex exec *)",
+      "Bash(gemini --version)",
+      "Bash(gemini --help)",
+      "Bash(cat)",
+      "Read(//tmp/**)",
+      "Bash(codex --version)",
+      "Bash(gemini -p \"Leia index.html e style.css aqui. Dá SÓ lista curta \\(max 15 bullets\\) das melhorias de design/layout mais fortes pra consultoria hospitalar premium: hierarquia, espaçamento, tipografia, cores, microinteracoes, seções fracas. Sem código, só diagnóstico.\")",
+      "Bash(curl -s http://localhost:8000/index.html)",
+      "Bash(pkill -f \"python -m http.server\")",
+      "Bash(python -m http.server 8000)",
+      "Bash(python3 *)",
+      "Bash(grep -n \"filosofia\" \"C:\\\\\\\\Users\\\\\\\\NATALIA\\\\\\\\Downloads\\\\\\\\site-pedro-ivo\\\\\\\\index.html\")",
+      "Bash(codex \"Leia o arquivo briefings/roteiro-1.md e compare com todos os textos de copy presentes no index.html. Verifique se os textos estão condizendo com o briefing — títulos, descrições, entregáveis, CTAs, nomes de seção, etc. Liste qualquer discrepância encontrada.\")",
+      "Bash(awk -F: '$1 > 3590')",
+      "Bash(git add *)",
+      "Skill(impeccable)",
+      "Bash(node *)",
+      "Bash(powershell -Command \"Select-String -Path style.css -Pattern 'gold-g|pill|eyebrow::before|data-reveal' | Select-Object -First 20\")",
+      "Bash(powershell -Command \"Select-String -Path index.html -Pattern 'style.css'\")",
+      "Bash(magick --version)",
+      "Bash(convert --version)",
+      "Bash(python -c \"from PIL import Image; print\\('PIL ok'\\)\")",
+      "Bash(pip install *)",
+      "Bash(git init *)",
+      "Bash(git remote *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git push *)"
+    ]
+  }
+}

@@ -1,0 +1,2 @@
+- [Repositório remoto ativo](project_repo.md) — origin aponta para `new-site-e4d` (redesign iniciado 2026-07-29)
+- [Briefing estratégico E4D](project_briefing_e4d.md) — top 3 dores, soluções e 3 números reais autorizados para publicar
